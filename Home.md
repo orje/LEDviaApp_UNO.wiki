@@ -28,7 +28,7 @@ Having all things togehter I was able to realize a first sketch and an app – b
 Through this thread of Robin2 http://forum.arduino.cc/index.php?topic=288234.0 and that from Nick Gammon http://www.gammon.com.au/serial I learned something about the function of the USART Serial communication and that there are interrupts involved. But I learned also that during the control of the LED stripe interrupts are not allowed. So the need of the interrupt for the USART Serial communication and the strictly interdict of using interrupts while controlling the LED stripe doesn't go together. If the interrupts are off, the Serial  communication can lose data and if the interrupts are on, the control of the stripe gets corrupted, because of the strict timing that is necessary.  
 Furthermore I learned that the Serial communication is asynchronous and I'm supposed to use a kind of a handshake and a frame around my communication data like a start and a stop sign for a tougher communication.  
 For the app I came out with this solution:
-![blocks](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/blocks.png)
+![blocks](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/blocks.png)
 Note that I don't react to every changes of the sliders right away but only when the sliders are let gone. That way only the final changes of the values will be communicated. This relieves the communication and shortened it to what is really necessary and so frees time for the LED conrol.  
 Second the Bluetooth adress of my HC-06 module is integrated for faster establishment of the Bluetooth connection and has to be changed when using a different one.
 ### 6  Structured programming  
@@ -38,7 +38,7 @@ For that reason I turned to the long way to learn to use the framework and the m
 With the state machine implementation it is easy and clear to splitt the two functions that should never be active at the same time: the Serial communication and the LED control.  
 One important trick with state machines, respectively event driven transitions from state to state is to use a time tick if needed to repeat something or to move on in a program. I use the same time tick for the periodically check of an app request, the handshake controlled communication and the progress in the LED programs. If there are needed more (like in my first attempt) they can simply be created in the ino sketch file within the model.  
 More information about the implementation are within the documentation of the model.
-![state machine](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/SMofLEDviaApp.png)
+![state machine](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/SMofLEDviaApp.png)
 ### 7  Concluding remarks
 So finally I realized my project with the following cornerstones:  
 A) I use two self exclusioning states: LED control and Serial communication.  
@@ -53,7 +53,7 @@ When the app sees the transmit char (10), also time triggered (9) by a Clock Tim
 With the start sign '<' the transfered data are processed until the stop sign '>' shows up (14). Then the acknowledge sign 'A' is send (14) and the sketch turns to the LED program (15).  
 When the app receives time triggered (16) the acknowledge sign it becomes ready for a next transmission (17).  
 The sketch looks periodically time triggered (1, 18) into the receive buffer and turns back right away to the LED program if there is no new request (2, 20).
-![handshake](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/handshake.png)
+![handshake](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/handshake.png)
 ### 8  Technical specifications
 Used hardware:  
 Samsung Galaxy S5, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B 5050 RGB Stripe with WS2811 Controller, AC adapter YU0510 5VDC 10A
@@ -75,7 +75,7 @@ the Arduino SPI library from the installation path
 %Arduino installation path%\Arduino\hardware\arduino\avr\libraries\SPI\src  
 
 To generate the sketch with the QM Graphical Modeling Tool the library from Nick Gammon and the SPI library from Arduino has to be in the sketch path. So the directory should look at least this way:  
-![sketch directory](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/sketch_directory.PNG)  
+![sketch directory](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/sketch_directory.PNG)  
 B) Again for information because I'm very thankful to them:  
 for sketch programming:  
 Robin2  
