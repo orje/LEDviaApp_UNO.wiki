@@ -74,7 +74,7 @@ https://github.com/nickgammon/NeoPixels_SPI
 the Arduino SPI library from the installation path  
 %Arduino installation path%\Arduino\hardware\arduino\avr\libraries\SPI\src  
 
-To generate the sketch with the QM Graphical Modeling Tool the library from Nick Gammon and the SPI library from Arduino has to be in the sketch path. So the directory should look at least this way:  
+To generate the sketch with the QM Graphical Modeling Tool the NeoPixels_SPI library from Nick Gammon and the SPI library from Arduino has to be in the sketch path. So the directory should look at least this way:  
 ![sketch directory](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/sketch_directory.PNG)  
 B) Again for information because I'm very thankful to them:  
 for sketch programming:  
