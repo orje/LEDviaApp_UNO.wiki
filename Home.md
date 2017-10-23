@@ -68,8 +68,7 @@ https://www.arduino.cc/en/Main/Software
 the QP-nano 5.8.2 for Arduino framework with its QM Graphical Modeling Tool 4.0.1  
 http://playground.arduino.cc/Code/QP  
 
-the LED library from Nick Gammon  
-https://github.com/nickgammon/NeoPixels_SPI  
+the LED [library](https://github.com/nickgammon/NeoPixels_SPI) from Nick Gammon  
 
 the Arduino SPI library from the Arduino IDE [distribution](https://github.com/arduino/Arduino/tree/master/hardware/arduino/avr/libraries/SPI/src)  
 or  
