@@ -71,7 +71,8 @@ http://playground.arduino.cc/Code/QP
 the LED library from Nick Gammon  
 https://github.com/nickgammon/NeoPixels_SPI  
 
-the Arduino SPI library from the installation path  
+the Arduino SPI library from the Arduino IDE [distribution](https://github.com/arduino/Arduino/tree/master/hardware/arduino/avr/libraries/SPI/src)  
+or  
 %Arduino installation path%\Arduino\hardware\arduino\avr\libraries\SPI\src  
 
 To generate the sketch with the QM Graphical Modeling Tool the NeoPixels_SPI library from Nick Gammon and the SPI library from Arduino has to be in the sketch path. So the directory should look at least this way:  
