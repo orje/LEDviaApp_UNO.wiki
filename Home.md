@@ -59,14 +59,11 @@ Used hardware:
 Samsung Galaxy S5, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B 5050 RGB Stripe with WS2811 Controller, AC adapter YU0510 5VDC 10A
 ### 9  Links
 A) To realize my project I used:  
-the online app Ide MIT App Inventor 2  
-http://appinventor.mit.edu/explore/get-started.html
+the online app Ide [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html)  
 
-the Arduino IDE 1.8.x  
-https://www.arduino.cc/en/Main/Software  
+the [Arduino IDE](https://www.arduino.cc/en/Main/Software) 1.8.x  
 
-the QP-nano 5.8.2 for Arduino framework with its QM Graphical Modeling Tool 4.0.1  
-http://playground.arduino.cc/Code/QP  
+[the](http://playground.arduino.cc/Code/QP) QP-nano 5.8.2 for Arduino framework with its QM Graphical Modeling Tool 4.0.1  
 
 the LED [library](https://github.com/nickgammon/NeoPixels_SPI) from Nick Gammon  
 
