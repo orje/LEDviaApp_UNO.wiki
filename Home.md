@@ -14,17 +14,19 @@ Within the Issues I list tasks that should or could still be done to improve the
 
 ### 2  Control of a LED stripe
 But first I had to learn how to program the WS2812B 5050 RGB stripe with the WS2811 Controller.  
-I found the [libraries from Adafruit](https://github.com/adafruit/Adafruit_NeoPixel) and the alternative [FastLED](https://github.com/FastLED/FastLED) which is mentioned in the Internet to be faster. Both libraries come with very nice examples.  
+I found the [libraries from Adafruit](https://github.com/adafruit/Adafruit_NeoPixel) and the alternative [FastLED](https://github.com/FastLED/FastLED) which in the Internet is mentioned to be faster. Both libraries come with very nice examples.  
 But I ended up with the small [library of Nick Gammon](https://github.com/nickgammon/NeoPixels_SPI), because it is lightweight and shows me the "bare metal" way to control the stripe so that I could integrate it in my sketch.
 
 ### 3  Starting with the Bluetooth module for the Arduino
-The next step was to get the communication between my handy and the Arduino with the Bluetooth module HC-06 to run. For that purpose I found very helpful [information from Martyn Currey](http://www.martyncurrey.com/arduino-and-hc-06-zs-040/).
+The next step was to get the communication between my handy and the Arduino with the Bluetooth module HC-06 to run. For that purpose I found very helpful [information from Martyn Currey](http://www.martyncurrey.com/arduino-and-hc-06-zs-040/).  
+
 ### 4  Programming of the handy app
 The third challenge was to find something to program a handy app.  
-Fortunately I didn't had to learn Java as I suspected, because according to my information from the internet this is the most common language for apps. Presumably this would have cost me a lot of additional time.  
+Fortunately I didn't had to learn Java as I suspected, because according to my information from the Internet this is the most common language for apps. Presumably this would have cost me a lot of additional time.  
 So I was glad to find the [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html). Martyn Currey did already work with it to [connect a bluetooth module and the Arduino](http://www.martyncurrey.com/arduinobtcontrol/).  
 Additional useful help in the Internet about the use of the App Inventor can be found from [Abraham Getzler](https://groups.google.com/forum/#!category-topic/mitappinventortest/2cd6Uz__xA0) and [Taifun](https://puravidaapps.com/snippets.php#2enableBT).  
-The App Inventor is completely graphical. And it is also event driven like Miro Samek's framework and that was the second challenge. I had to get used to it, because in the beginning this was irritating. But with all the good informations in the Internet about using the App Inventor I made progress quiete soon.
+The App Inventor is completely graphical. And it is also event driven like Miro Samek's framework and that was the second challenge. I was used to sequential program structure had to get used to the event approach. But with all the good informations in the Internet about using the App Inventor I made progress quiete soon.  
+
 ### 5  First Arduino sketch and handy app attempt
 Having all things togehter I was able to realize a first sketch and an app – but got right away into trouble or let's say had to enter the next level in embedded programming: Dealing with the hardware. I simply transmitted the colour values that I generated with the sliders in my app and soon the Arduino and the app got stuck.  
 Through this [thread of Robin2](http://forum.arduino.cc/index.php?topic=396450) and that from [Nick Gammon](http://www.gammon.com.au/serial) I learned something about the function of the USART Serial communication and that there are interrupts involved. But I learned also that during the control of the LED stripe interrupts are not allowed. So the need of the interrupt for the USART Serial communication and the strictly interdict of using interrupts while controlling the LED stripe doesn't go together. If the interrupts are off, the Serial  communication can lose data and if the interrupts are on, the control of the stripe gets corrupted, because of the strict timing that is necessary.  
@@ -32,13 +34,18 @@ Furthermore I learned that the Serial communication is asynchronous and I'm supp
 For the app I came out with this solution:
 ![blocks](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/blocks.png)
 Note that I don't react to every changes of the sliders right away but only when the sliders are let gone. That way only the final changes of the values will be communicated. This relieves the communication and shortened it to what is really necessary and so frees time for the LED conrol.  
-Second the Bluetooth adress of my HC-06 module is integrated for faster establishment of the Bluetooth connection and has to be changed when using a different one.
+Second the Bluetooth adress of my HC-06 module is integrated for faster establishment of the Bluetooth connection and has to be changed when using a different one.  
+
 ### 6  Structured programming  
 Even though I tried to structure my sketch as general supposed like using small functions, using a switch/case structure and avoid blocking functions like delay(), I was not very happy with the overview. I needed a few status variables and was jumping from function to function. And with every change I had to check the crosslinks and go almost through the whole code.  
 This is the same experience I make in my job. As better a program is structured and if the structure is anyhow shown in a graphical manner, the better it is to care for.  
-For that reason I turned to the long way to learn to use the framework and the modeling tool from Miro Samek (link above). I liked it right away even though my knowledge doesn't reach into its totally depth. The graphical modeling tool gives me a good overview coupled with the ability of  using code in the states, in the transitions or even in the underlying ino sketch. Furthermore I can use hierachical states what saves me repetitions. And last but not least the framework does only react on signals and events depending on the current state. For that reason I don't have to lock them in other states manually like in sequential programs. All this together are great benefits.  
+For that reason I turned to the long way to learn to use the framework and the modeling tool from Miro Samek (link above).  
+I liked it right away even though my knowledge doesn't reach into its totally depth. The graphical modeling tool gives me a good overview coupled with the ability of using code in the states, in the transitions or even in the underlying ino sketch.  
+Furthermore I can use hierachical states what saves me repetitions.  
+And last but not least the framework does only react on signals and events depending on the current state. For that reason I don't have to lock them in other states manually like in sequential programs.  
+All this together are great benefits IMHO.  
 With the state machine implementation it is easy and clear to splitt the two functions that should never be active at the same time: the Serial communication and the LED control.  
-One important trick with state machines, respectively event driven transitions from state to state is to use a time tick if needed to repeat something or to move on in a program. I use the same time tick for the periodically check of an app request, the handshake controlled communication and the progress in the LED programs. If there are needed more (like in my first attempt) they can simply be created in the ino sketch file within the model.  
+One important trick with state machines, respectively event driven transitions from state to state is to use a time tick if needed to repeat something or to move on in a program. I use the same time tick for the periodically check of an app request, the handshake controlled communication and the progress in the LED programs. Should there are needed more (like in my first attempt) they can simply be created in the ino sketch file within the model.  
 More information about the implementation are within the documentation of the model.
 ![state machine](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/SMofLEDviaApp.png)
 ### 7  Concluding remarks
@@ -47,11 +54,12 @@ A) I use two self exclusioning states: LED control and Serial communication.
 B) To reduce the communication load I only transfer the changed values and so the frame is only 4 char long:  
 1 char for the selected value together with 1 char of the selected colour or the selected LED program. Ahead of these 2 chars comes 1 char as a start sign. And afterwards comes 1 char as a stop sign.  
 C) I don't use the USART Serial interrupt itself, because it could fire at any time and so causes problems with the LED control (explained above). Instead I look activly time triggered into the USART Serial receive buffer for a new communication request from the app. The app only sends one char as a request, because this will arrive in the USART receive buffer just by hardware, independent of what the software is doing.  
+(see post #11 in this [topic](https://forum.arduino.cc/index.php?topic=494199.msg3373826#quickreply))  
 D) An once started communication has to be ended before a new one is allowed to keep control over the two basic states.  
 E) An expected trouble free handshake is implemented this way (see picture below):  
 If a colour or a LED program is changed in the app (4) and there isn't already a communication going on, it first sends only 1 char 'R' as a request to the Arduino and waits for the answer (5).  
 The char lands in the USART Serial receive buffer. The sketch looks time triggered (6) into the receive buffer and when it sees the request (7), it sends a transmit char 'T' to the app (8).  
-When the app sees the transmit char (10), also time triggered (9) by a Clock Timer, it sends the 4 char data (11) and waits for the acknowledge of the Arduino. Because the sketch knows at this time that it awaits data it looks time triggered (12) for the start sign (13).
+When the app sees the transmited char (10), also time triggered (9) by a Clock Timer, it sends the 4 char data (11) and waits for the acknowledge of the Arduino. Because the sketch knows at this time that it awaits data it looks time triggered (12) for the start sign (13).
 With the start sign '<' the transfered data are processed until the stop sign '>' shows up (14). Then the acknowledge sign 'A' is send (14) and the sketch turns to the LED program (15).  
 When the app receives time triggered (16) the acknowledge sign it becomes ready for a next transmission (17).  
 The sketch looks periodically time triggered (1, 18) into the receive buffer and turns back right away to the LED program if there is no new request (2, 20).
@@ -64,7 +72,7 @@ A) To realize my project I used the following software. Please refer to the side
 * the online app Ide [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html)  
 * the [Arduino IDE](https://www.arduino.cc/en/Main/Software) 1.8.x  
 * the [QP-nano 5.8.2 for Arduino framework with its QM Graphical Modeling Tool 4.0.1](http://playground.arduino.cc/Code/QP)
-* the LED library from [Nick Gammon](https://github.com/nickgammon/NeoPixels_SPI)  
+* the [LED library from Nick Gammon](https://github.com/nickgammon/NeoPixels_SPI)  
 * the [Arduino SPI library](https://github.com/arduino/Arduino/tree/master/hardware/arduino/avr/libraries/SPI/src)  
 or  
 * %Arduino installation path%\Arduino\hardware\arduino\avr\libraries\SPI\src  
@@ -73,7 +81,7 @@ To generate the sketch with the QM Graphical Modeling Tool the NeoPixels_SPI lib
 ![sketch directory](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/sketch_directory.PNG)  
 B) Again for information because I'm very thankful to them:  
 for sketch programming:  
-[Robin2](http://forum.arduino.cc/index.php?topic=396450), [Nick Gammon](http://www.gammon.com.au/forum/?id=10894) and [this](http://www.gammon.com.au/serial) and [that](http://www.gammon.com.au/forum/?id=13357), [Martyn Currey](http://www.martyncurrey.com/arduino-and-hc-06-zs-040/) and [this](http://www.martyncurrey.com/arduinobtcontrol/)  
+[Robin2](http://forum.arduino.cc/index.php?topic=396450), [Nick Gammon](http://www.gammon.com.au/forum/?id=10894) and [here](http://www.gammon.com.au/serial) and [here](http://www.gammon.com.au/forum/?id=13357), [Martyn Currey](http://www.martyncurrey.com/arduino-and-hc-06-zs-040/) and [here](http://www.martyncurrey.com/arduinobtcontrol/)  
 
 for QM programming:  
 [here](https://state-machine.com/arduino/)  
