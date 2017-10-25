@@ -71,27 +71,10 @@ To generate the sketch with the QM Graphical Modeling Tool the NeoPixels_SPI lib
 ![sketch directory](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/sketch_directory.PNG)  
 B) Again for information because I'm very thankful to them:  
 for sketch programming:  
-Robin2  
-	http://forum.arduino.cc/index.php?topic=288234.0
-
-Nick Gammon  
-	http://www.gammon.com.au/forum/?id=10894
-	http://www.gammon.com.au/serial
-	http://www.gammon.com.au/forum/?id=13357
-
-Martyn Currey  
-	http://www.martyncurrey.com/arduino-and-hc-06-zs-040/
-	http://www.martyncurrey.com/arduinobtcontrol/
+[Robin2](http://forum.arduino.cc/index.php?topic=396450), [Nick Gammon](http://www.gammon.com.au/forum/?id=10894) and [this](http://www.gammon.com.au/serial) and [that](http://www.gammon.com.au/forum/?id=13357), [Martyn Currey](http://www.martyncurrey.com/arduino-and-hc-06-zs-040/) and [this](http://www.martyncurrey.com/arduinobtcontrol/)  
 
 for QM programming:  
-	https://state-machine.com/arduino/
+[here](https://state-machine.com/arduino/)  
 
 for app programming:  
-MIT App Inventor 2 Forum  
-	https://groups.google.com/forum/#!forum/mitappinventortest/categories
-
-Taifun  
-	https://puravidaapps.com/snippets.php#2enableBT
-
-Abraham Getzler  
-	https://groups.google.com/forum/#!category-topic/mitappinventortest/2cd6Uz__xA0
+[MIT App Inventor 2 Forum](https://groups.google.com/forum/#!forum/mitappinventortest/categories), [Taifun](https://puravidaapps.com/snippets.php#2enableBT) and [Abraham Getzler](https://groups.google.com/forum/#!category-topic/mitappinventortest/2cd6Uz__xA0)
