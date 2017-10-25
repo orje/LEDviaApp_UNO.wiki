@@ -43,7 +43,7 @@ For that reason I turned to the long way to learn to use the framework and the m
 I liked it right away even though my knowledge doesn't reach into its totally depth. The graphical modeling tool gives me a good overview coupled with the ability of using code in the states, in the transitions or even in the underlying ino sketch.  
 Furthermore I can use hierachical states what saves me repetitions.  
 And last but not least the framework does only react on signals and events depending on the current state. For that reason I don't have to lock them in other states manually like in sequential programs.  
-All this together are great benefits IMHO.  
+IMHO all this together are great benefits.  
 With the state machine implementation it is easy and clear to splitt the two functions that should never be active at the same time: the Serial communication and the LED control.  
 One important trick with state machines, respectively event driven transitions from state to state is to use a time tick if needed to repeat something or to move on in a program. I use the same time tick for the periodically check of an app request, the handshake controlled communication and the progress in the LED programs. Should there are needed more (like in my first attempt) they can simply be created in the ino sketch file within the model.  
 More information about the implementation are within the documentation of the model.
