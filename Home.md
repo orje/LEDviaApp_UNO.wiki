@@ -47,7 +47,7 @@ IMHO all this together are great benefits.
 With the state machine implementation it is easy and clear to splitt the two functions that should never be active at the same time: the Serial communication and the LED control.  
 One important trick with state machines, respectively event driven transitions from state to state is to use a time tick if needed to repeat something or to move on in a program. I use the same time tick for the periodically check of an app request, the handshake controlled communication and the progress in the LED programs. Should there are needed more (like in my first attempt) they can simply be created in the ino sketch file within the model.  
 More information about the implementation are within the documentation of the model.  
-Here's the state-machine:
+Here's the UML state-machine:
 ![state machine](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/SMofLEDviaApp.png)
 ### 7  Concluding remarks
 So finally I realized my project with the following cornerstones:  
