@@ -1,5 +1,5 @@
 # LEDviaApp
-### 1  Introduction
+### 1  Short introduction story about me and the project
 For the beginning, a short introduction of myself.  
 I'm from Germany and professionally I work as an industrial electronics since many years. I put production machines into operation, optimize and repair them and do the troubleshooting. To do this, one task is to look into the programmings of the controls. And from time to time I do some changes in the programs. Most of the PLC controls are from the Siemens Simatic line or simular PLC.  
 With Arduino and the C language as a hobby I started in my free time in 2015.  
@@ -11,10 +11,12 @@ As an interesting and advanced project for me I decided to start with the contro
 But as a newbie and a hobbiest it took me a longer time to understand Miro's framework and model to end up this project. Puh!  
 So please don't mind if I'm sometimes a little bit euphoric about my success. And don't mind if maybe you as a professionell C and/or embedded programmer would come to other solutions. I would really like to learn from your reviews.  
 Within the Issues I list tasks that should or could still be done to improve the project.  
+
 ### 2  Control of a LED stripe
 But first I had to learn how to program the WS2812B 5050 RGB stripe with the WS2811 Controller.  
 I found the [libraries from Adafruit](https://github.com/adafruit/Adafruit_NeoPixel) and the alternative [FastLED](https://github.com/FastLED/FastLED) which is mentioned in the Internet to be faster. Both libraries come with very nice examples.  
 But I ended up with the small [library of Nick Gammon](https://github.com/nickgammon/NeoPixels_SPI), because it is lightweight and shows me the "bare metal" way to control the stripe so that I could integrate it in my sketch.
+
 ### 3  Starting with the Bluetooth module for the Arduino
 The next step was to get the communication between my handy and the Arduino with the Bluetooth module HC-06 to run. For that purpose I found very helpful [information from Martyn Currey](http://www.martyncurrey.com/arduino-and-hc-06-zs-040/).
 ### 4  Programming of the handy app
