@@ -26,7 +26,8 @@ Fortunately I didn't had to learn Java as I suspected, because according to my i
 So I was glad to find the [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html). Martyn Currey did already work with it to [connect a bluetooth module and the Arduino](http://www.martyncurrey.com/arduinobtcontrol/).  
 Additional useful help in the Internet about the use of the App Inventor can be found from [Abraham Getzler](https://groups.google.com/forum/#!category-topic/mitappinventortest/2cd6Uz__xA0) and [Taifun](https://puravidaapps.com/snippets.php#2enableBT).  
 The App Inventor is completely graphical. And it is also event driven like Miro Samek's framework and that was the second challenge. I was used to sequential program structure and had to get used to the event approach. But with all the good informations in the Internet about using the App Inventor I made progress quiete soon.  
-The app looks like ![this:](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/Emulator.PNG).
+The app looks like [this:](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/Emulator.PNG).
+
 ### 5  First Arduino sketch and handy app attempt
 Having all things togehter I was able to realize a first sketch and an app – but got right away into trouble or let's say had to enter the next level in embedded programming: Dealing with the hardware. I simply transmitted the colour values that I generated with the sliders in my app and soon the Arduino and the app got stuck.  
 Through this [thread of Robin2](http://forum.arduino.cc/index.php?topic=396450) and that from [Nick Gammon](http://www.gammon.com.au/serial) I learned something about the function of the USART Serial communication and that there are interrupts involved. But I learned also that during the control of the LED stripe interrupts are not allowed. So the need of the interrupt for the USART Serial communication and the strictly interdict of using interrupts while controlling the LED stripe doesn't go together. If the interrupts are off, the Serial  communication can lose data and if the interrupts are on, the control of the stripe gets corrupted, because of the strict timing that is necessary.  
@@ -48,7 +49,8 @@ With the state machine implementation it is easy and clear to splitt the two fun
 One important trick with state machines, respectively event driven transitions from state to state is to use a time tick if needed to repeat something or to move on in a program. I use the same time tick for the periodically check of an app request, the handshake controlled communication and the progress in the LED programs. Should there are needed more (like in my first attempt) they can simply be created in the ino sketch file within the model.  
 More information about the implementation are within the documentation of the model.  
 Here's the UML state machine:
-![state machine](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/SMofLEDviaApp.png)
+![state machine](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/SMofLEDviaApp.png)  
+
 ### 7  Concluding remarks
 So finally I realized my project with the following cornerstones:  
 A) I use two self exclusioning states: LED control and Serial communication.  
@@ -64,10 +66,12 @@ When the app sees the transmited char (10), also time triggered (9) by a Clock T
 With the start sign '<' the transfered data are processed until the stop sign '>' shows up (14). Then the acknowledge sign 'A' is send (14) and the sketch turns to the LED program (15).  
 When the app receives time triggered (16) the acknowledge sign it becomes ready for a next transmission (17).  
 The sketch looks periodically time triggered (1, 18) into the receive buffer and turns back right away to the LED program if there is no new request (2, 20).
-![handshake](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/handshake.png)
+![handshake](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/handshake.png)  
+
 ### 8  Technical specifications
 Used hardware:  
-Samsung Galaxy S5, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B 5050 RGB Stripe with WS2811 Controller, AC adapter YU0510 5VDC 10A
+Samsung Galaxy S5, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B 5050 RGB Stripe with WS2811 Controller, AC adapter YU0510 5VDC 10A  
+
 ### 9  Links
 A) To realize my project I used the following software. Please refer to the sides to see how to install and to setup the different tools. I give only some hints:    
 * the online app Ide [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html)  
