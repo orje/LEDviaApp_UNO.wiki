@@ -73,7 +73,7 @@ Used hardware:
 Samsung Galaxy S5, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B 5050 RGB Stripe with WS2811 Controller, AC adapter YU0510 5VDC 10A  
 
 ### 9  Links
-A) To realize my project I used the following software. Please refer to the sides to see how to install and to setup the different tools. I give only some hints:    
+A) To realize my project I used the following software (actually also with higher versions). Please refer to the linked sides to see how to install and setup the different tools.
 * the online app Ide [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html)  
 * the [Arduino IDE](https://www.arduino.cc/en/Main/Software) 1.8.x  
 * the [QP-nano 5.8.2 for Arduino framework with its QM Graphical Modeling Tool 4.0.1](http://playground.arduino.cc/Code/QP)
@@ -84,7 +84,7 @@ or
 
 To generate the sketch with the QM Graphical Modeling Tool the NeoPixels_SPI library from Nick Gammon and the SPI library from Arduino has to be in the sketch path. So the directory should look at least this way:  
 ![sketch directory](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/sketch_directory.PNG)  
-B) Again for information because I'm very thankful to them:  
+B) Again for information, because I'm very thankful to them:  
 for sketch programming:  
 [Robin2](http://forum.arduino.cc/index.php?topic=396450), [Nick Gammon](http://www.gammon.com.au/forum/?id=10894) and [here](http://www.gammon.com.au/serial) and [here](http://www.gammon.com.au/forum/?id=13357), [Martyn Currey](http://www.martyncurrey.com/arduino-and-hc-06-zs-040/) and [here](http://www.martyncurrey.com/arduinobtcontrol/)  
 
