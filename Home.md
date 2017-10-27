@@ -52,13 +52,14 @@ Here's the UML state machine:
 
 ### 7  Concluding remarks
 So finally I realized my project with the following cornerstones:  
-A) I use two **exclusive states**: LED control and Serial communication.  
+A) I use two **exclusive (super-)states**: LED control and Serial communication.  
+Both superstates and there substates has to run completely through before it can be changed into the other superstate (so called **RTC**).
 B) To **reduce** the **communication load** I only transfer the changed values and so the frame is only 4 char long:  
 1 char for the selected value together with 1 char of the selected colour or the selected LED program. Ahead of these 2 chars comes 1 char as a start sign. And afterwards comes 1 char as a stop sign.  
 C) I **don't use** the **USART Serial interrupt** itself, because it could fire at any time and so causes problems with the LED control (explained above). Instead I **look** activly **time triggered into the USART Serial receive buffer** for a new communication request from the app.  
 D) The app **only sends one char as a request**, because this will arrive in the USART receive buffer just by hardware, independent of what the software is doing.  
 (see great post #11 in this [topic](https://forum.arduino.cc/index.php?topic=494199.msg3373826#quickreply))!  
-F) An **once started communication has to be ended** before a new one is allowed to keep control over the two basic states.  
+F) An **once started communication** in the app **has to be ended** before a new one is allowed to not mess it up.  
 G) An expected trouble free **handshake** is implemented this way (see picture below):  
 If a colour or a LED program is changed in the app (4) and there isn't already a communication going on, it first sends only 1 char 'R' as a request to the Arduino and waits for the answer (5).  
 The char lands in the USART Serial receive buffer. The sketch looks time triggered (6) into the receive buffer and when it sees the request (7), it sends a transmit char 'T' to the app (8).  
