@@ -76,13 +76,13 @@ Samsung Galaxy S5, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B
 A) To realize my project I used the following software (actually also with higher versions). Please refer to the linked sides to see how to install and setup the different tools.
 * the online app Ide [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html)  
 * the [Arduino IDE](https://www.arduino.cc/en/Main/Software) 1.8.x  
-* the [QP-nano 5.8.2 for Arduino framework with its QM Graphical Modeling Tool 4.0.1](http://playground.arduino.cc/Code/QP)
+* the [QP-nano 5.8.2 for Arduino framework with its graphical QM Modeling Tool 4.0.1](http://playground.arduino.cc/Code/QP)
 * the [LED library from Nick Gammon](https://github.com/nickgammon/NeoPixels_SPI)  
 * the [Arduino SPI library](https://github.com/arduino/Arduino/tree/master/hardware/arduino/avr/libraries/SPI/src)  
 or  
 * %Arduino installation path%\Arduino\hardware\arduino\avr\libraries\SPI\src  
 
-To generate the sketch with the QM Graphical Modeling Tool the NeoPixels_SPI library from Nick Gammon and the SPI library from Arduino has to be in the sketch path. So the directory should look at least this way:  
+To generate the sketch with the graphical QM Modeling Tool the NeoPixels_SPI library from Nick Gammon and the SPI library from Arduino has to be in the sketch path. So the directory should look at least this way:  
 ![sketch directory](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/sketch_directory.PNG)  
 B) Again for information, because I'm very thankful to them:  
 for sketch programming:  
