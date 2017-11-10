@@ -21,7 +21,7 @@ The next step was to get the communication between my handy and the Arduino with
 ### 4  Programming of the handy app
 The third challenge was to find something to program a handy app.  
 Fortunately I didn't had to learn Java as I suspected, because according to my information from the Internet this is the most common language for apps. Presumably this would have cost me a lot of additional time.  
-So I was glad to find the [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html). Martyn Currey did already work with it to [connect a bluetooth module and the Arduino](http://www.martyncurrey.com/arduinobtcontrol/).  
+So I was glad to find the [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html). Martyn Currey did already work with it to [connect a bluetooth module and the Arduino](http://www.martyncurrey.com/arduinobtcontrol/). 
 Additional useful help in the Internet about the use of the App Inventor can be found from [Abraham Getzler](https://groups.google.com/forum/#!category-topic/mitappinventortest/2cd6Uz__xA0) and [Taifun](https://puravidaapps.com/snippets.php#2enableBT).  
 The App Inventor is completely graphical. And it is also event driven like Miro Samek's framework and that was the second challenge. I was used to sequential program structure and had to get used to the event approach. But with all the good informations in the Internet about using the App Inventor I made progress quiete soon.  
 The yet simple app looks like [this](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/Emulator.PNG).
