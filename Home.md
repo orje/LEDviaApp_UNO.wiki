@@ -75,8 +75,8 @@ Samsung Galaxy S5, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B
 ### 9  Links
 A) To realize my project I used the following software (actually also with higher versions). Please refer to the linked sides to see how to install and setup the different tools.
 * the online app Ide [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html)  
-* the [Arduino IDE](https://www.arduino.cc/en/Main/Software) 1.8.x  
-* the [QP-nano 5.8.2 for Arduino framework with its graphical QM Modeling Tool 4.0.1](http://playground.arduino.cc/Code/QP)
+* the [Arduino IDE](https://www.arduino.cc/en/Main/Software) 1.8.4  
+* the [QP-nano 5.9.8 for Arduino framework with its graphical QM Modeling Tool 4.0.3](http://playground.arduino.cc/Code/QP)
 * the [LED library from Nick Gammon](https://github.com/nickgammon/NeoPixels_SPI)  
 * the [Arduino SPI library](https://github.com/arduino/Arduino/tree/master/hardware/arduino/avr/libraries/SPI/src)  
 or  
