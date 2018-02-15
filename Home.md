@@ -67,7 +67,7 @@ With the start sign '<', the transfered data are processed until the stop sign '
 When the app receives time triggered (16) the acknowledge sign it becomes ready for a next transmission (17).  
 The sketch looks periodically time triggered (1, 18) into the receive buffer and turns back right away to the LED program if there is no new request (2, 19).
 ![handshake](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/handshake.png)
-H) Additionally I guard the communication in the app with a counter and break it if the counter runs out.  
+H) Additionally I guard the communication in the app and the sketch with counters and break it if the counters runs out. The app shows a message. 
 
 ### 8  Technical specifications
 Used hardware:  
