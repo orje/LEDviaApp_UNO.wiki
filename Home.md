@@ -58,7 +58,7 @@ B) To **reduce** the **communication load** I only transfer the changed values a
 C) I **don't use** the **USART Serial interrupt** itself, because it could fire at any time and so causes problems with the LED control (explained above). Instead I **look** actively **time triggered into the USART Serial receive buffer** for a new communication request from the app.  
 D) The app **only sends one char as a request**, because this will arrive in the USART receive buffer just by hardware, independent of what the software is doing.  
 (see the very helpful post #11 in this [topic](https://forum.arduino.cc/index.php?topic=494199.msg3373826#quickreply))!  
-F) An **once started communication** in the app **has to be ended** before a new one is allowed to not mess it up.  
+F) An **once started communication** in the app **has to be ended** before a new one is allowed to not mess it up. As the only exception I guard whether there is a failure in the communication (see H).  
 G) An expected trouble free **handshake** is implemented this way (see picture below):  
 If a colour or a LED program is changed in the app (4) and there isn't already a communication going on, it first sends only 1 char 'R' as a request to the Arduino and waits for the answer (5).  
 The char lands in the USART Serial receive buffer. The sketch looks time triggered (6) into the receive buffer and when it sees the request (7), it sends a transmit char 'T' to the app (8).  
