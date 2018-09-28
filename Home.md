@@ -8,7 +8,7 @@ First I tried to find some German lessons and books in the Internet to learn fro
 With these books I learned competently something about the C language, but not very much about structuring a program for an embedded system. In the Internet I stumbled over terms like Automata Theory, Finite State Machine and conceptions from Moore and Mealy. That was the additionally piece to C that I was looking for. And right on the Arduino homepage I found the [framework plus the modeling tool of Miro Samek](http://playground.arduino.cc/Code/QP) that integrates different programming concepts.  
 I decided to start with the controling of a LED stripe with a handy as an interesting and advanced project for me. 
 But as a newbie and a hobbiest it took me a longer time to understand Miro's framework and model to end up this project. Puh!  
-So please don't mind if I'm sometimes a little bit euphoric about my success. And also don't mind if maybe you as a professionell C and/or embedded programmer would come to other solutions. I would really like to learn from your reviews, maybe in the Issues.  
+So please don't mind if I'm sometimes a little bit euphoric about _my _success. And also don't mind if maybe you as a professionell C and/or embedded programmer would come to other solutions. I would really like to learn from your reviews, maybe in the Issues.  
 Within the Issues I list tasks that should or could still be done to improve the project.  
 
 ### 2  Control of a LED stripe
