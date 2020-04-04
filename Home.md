@@ -96,8 +96,8 @@ To realize my project I used the following software. (Please refer to the linked
 * To generate the app with the MIT App Inventor 2, the aia file is needed.
 
 ### 10 Thanks
-Again for information, because I'm very thankful to them:
-for sketch programming:
+Again for information, because I'm very thankful to them:  
+for sketch programming:  
 [Robin2](http://forum.arduino.cc/index.php?topic=396450), [Nick Gammon](http://www.gammon.com.au/forum/?id=10894) and [here](http://www.gammon.com.au/serial) and [here](http://www.gammon.com.au/forum/?id=13357), [Martyn Currey](http://www.martyncurrey.com/arduino-and-hc-06-zs-040/) and [here](http://www.martyncurrey.com/arduinobtcontrol/)  
 
 for QM programming:
