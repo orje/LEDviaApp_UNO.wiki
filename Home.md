@@ -73,7 +73,7 @@ H) For the reason that the step chain communication handshake could hang up for 
 
 ### 8  Technical specifications
 Used hardware:  
-Samsung Galaxy S5, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B 5050 RGB Stripe with WS2811 Controller, AC adapter YU0510 5VDC 10A  
+Samsung Galaxy S5 & S7, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B 5050 RGB Stripe with WS2811 Controller, AC adapter YU0510 5VDC 10A  
 
 ### 9  Links
 A) To realize my project I used the following software (actually also with higher versions). Please refer to the linked sides to see how to install and setup the different tools.
