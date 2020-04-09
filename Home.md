@@ -82,7 +82,7 @@ To realize my project the following software and files are needed. (Please refer
 * the [Arduino IDE](https://www.arduino.cc/en/Main/Software)
 * the [The Quantum Leaps' QP™ real-time embedded frameworks and the QM™ modeling tool](http://www.state-machine.com/arduino/) and my [model](https://github.com/orje/LEDviaApp_UNO/blob/master/LEDviaApp.qm)
 * the [LED library from Nick Gammon](https://github.com/nickgammon/NeoPixels_SPI)   
-Put the files into your \*Sketchbook location*\libraries\NeoPixels_SPI
+Put the files into your \*Arduino Sketchbook location*\libraries\NeoPixels_SPI
 * To build and upload the model, please follow the instructions in [AN_Event-Driven_Arduino_QP-QM.pdf - chapter 2.3](http://www.state-machine.com/doc/AN_Event-Driven_Arduino_QP-QM.pdf).
 ### 10 Thanks
 Again for information, because I'm very thankful to them:   
