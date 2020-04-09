@@ -25,8 +25,8 @@ Fortunately I didn't had to learn Java as I suspected, because according to my i
 So I was glad to find the [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html). Martyn Currey did already work with it to [connect a bluetooth module and the Arduino](http://www.martyncurrey.com/arduinobtcontrol/). 
 Additional useful help can be found in [MIT App Inventor 2 forum](https://groups.google.com/forum/#!forum/mitappinventortest) by [Taifun](https://puravidaapps.com/snippets.php#2enableBT) or searching for Abraham Getzler.   
 The App Inventor is completely graphical. And it is also event driven like Miro Samek's framework and that was the second challenge. I was used to sequential program structure and had to get used to the event approach. But with all the good informations in the Internet about using the MIT App Inventor 2 I made progress quite soon.   
-The app looks like this:![this](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/App.png)
-
+The app looks like this:   
+![this](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/App.png)
 ### 5  First Arduino sketch and handy app attempt
 Having all things together I was able to realize a first sketch and an app – but got right away into trouble or let's say, had to enter the next level in embedded programming: Dealing with the hardware.   
 I simply transmitted the color values that I generated with the sliders in my app and soon the Arduino and the app got stuck because of the permanent data transfer.   
