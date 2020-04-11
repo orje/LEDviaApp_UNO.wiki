@@ -79,10 +79,16 @@ Samsung Galaxy S5 & S7, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS
 ### 9  Set up
 To realize my project the following software and files are needed. (Please refer to the linked sides to see how to install and setup the different tools.)
 * the online app Ide [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html) and my [aia file](https://github.com/orje/LEDviaApp_UNO/blob/master/LEDviaApp.aia).
+
 * the [Arduino IDE](https://www.arduino.cc/en/Main/Software)
+
 * the [The Quantum Leaps' QP™ real-time embedded frameworks and the QM™ modeling tool](http://www.state-machine.com/arduino/) and my [model](https://github.com/orje/LEDviaApp_UNO/blob/master/LEDviaApp.qm)
+
 * the [LED library from Nick Gammon](https://github.com/nickgammon/NeoPixels_SPI)   
-Put the files into an own directory: \Your Arduino Sketchbook location\libraries\NeoPixels_SPI
+  Put the files into an own directory: \Your Arduino Sketchbook location\libraries\NeoPixels_SPI   
+
+  Your directory should look like this: ![directory](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/sketch_directory.PNG)
+
 * To build and upload the model, please follow the instructions in [AN_Event-Driven_Arduino_QP-QM.pdf - chapter 2.3](http://www.state-machine.com/doc/AN_Event-Driven_Arduino_QP-QM.pdf).
 ### 10 Thanks
 Again for information, because I'm very thankful to them:   
