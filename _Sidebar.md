@@ -3,7 +3,7 @@
   * [2 led](https://github.com/orje/LEDviaApp_UNO/wiki#2--control-of-a-led-stripe)
   * [3 bluetooth](https://github.com/orje/LEDviaApp_UNO/wiki#3--starting-with-the-bluetooth-module-for-the-arduino)
   * [4 app](https://github.com/orje/LEDviaApp_UNO/wiki#4--programming-of-the-handy-app)
-  * [5 sketch](https://github.com/orje/LEDviaApp_UNO/wiki#5--first-arduino-sketch-and-handy-app-attempt)
+  * [5 attempt](https://github.com/orje/LEDviaApp_UNO/wiki#5--first-arduino-sketch-and-handy-app-attempt)
   * [6 programming](https://github.com/orje/LEDviaApp_UNO/wiki#6--structured-programming)
   * [7 remarks](https://github.com/orje/LEDviaApp_UNO/wiki#7--concluding-remarks)
   * [8 specifications](https://github.com/orje/LEDviaApp_UNO/wiki#8--technical-specifications)
