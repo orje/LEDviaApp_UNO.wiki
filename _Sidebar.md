@@ -1,5 +1,5 @@
-  * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-  * [short-introduction](https://github.com/orje/LEDviaApp_UNO/wiki#1--short-introduction-story-about-me-and-the-project)
+  * [Home](https://github.com/orje/LEDviaApp_UNO/wiki#ledviaapp)
+  * [introduction](https://github.com/orje/LEDviaApp_UNO/wiki#1--short-introduction-story-about-me-and-the-project)
   * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
