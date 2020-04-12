@@ -1,5 +1,4 @@
-  * [Home](https://github.com/orje/LEDviaApp_UNO/wiki#ledviaapp)
-  * [1 introduction](https://github.com/orje/LEDviaApp_UNO/wiki#1--short-introduction-story-about-me-and-the-project)
+* [1 introduction](https://github.com/orje/LEDviaApp_UNO/wiki#1--short-introduction-story-about-me-and-the-project)
   * [2 led](https://github.com/orje/LEDviaApp_UNO/wiki#2--control-of-a-led-stripe)
   * [3 bluetooth](https://github.com/orje/LEDviaApp_UNO/wiki#3--starting-with-the-bluetooth-module-for-the-arduino)
   * [4 app](https://github.com/orje/LEDviaApp_UNO/wiki#4--programming-of-the-handy-app)
