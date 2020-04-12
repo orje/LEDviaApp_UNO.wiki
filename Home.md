@@ -75,7 +75,11 @@ The sketch looks periodically time triggered (1, 18) into the receive buffer and
 G) For the reason that the step chain communication handshake could hang up for any means (morelikely the handy than the Arduino), I **guard the communication** in the app and the sketch with counters and break it if the counters runs out.   The app shows a message, the Arduino could have a LED. 
 ### 8  Technical specifications
 Used hardware:   
-Samsung Galaxy S5 & S7, HC-06 Bluetooth-Modul, Arduino UNO Rev 3, 2m 120 LEDs WS2812B 5050 RGB Stripe with WS2811 Controller, AC adapter YU0510 5VDC 10A
+Samsung Galaxy S5 & S7   
+HC-06 Bluetooth-Modul   
+Arduino UNO Rev 3   
+2m 120 LEDs WS2812B 5050 RGB Stripe with WS2811 Controller   
+AC adapter YU0510 5VDC 10A
 ### 9  Set up
 To realize my project the following software and files are needed. (Please refer to the linked sides to see how to install and setup the different tools.)
 * the online app Ide [MIT App Inventor 2](http://appinventor.mit.edu/explore/get-started.html) and my [aia file](https://github.com/orje/LEDviaApp_UNO/blob/master/LEDviaApp.aia).
