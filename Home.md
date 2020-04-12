@@ -61,7 +61,7 @@ Ahead of these 2 chars comes 1 char as a start sign.
 And afterwards comes 1 char as a stop sign.   
 C) I **don't use** the **USART Serial interrupt** itself, because it could fire at any time and so causes problems with the LED control (explained above). Instead I **look** actively **time triggered into the USART Serial receive buffer** for a new communication request from the app.   
 D) The app **only sends one char as a request**, because this will arrive in the USART receive buffer just by hardware, independent of what the software is doing.
-(see the very helpful post #11 in this [topic](https://forum.arduino.cc/index.php?topic=494199.msg3373826#quickreply))!   
+(see the _very helpful post #11_ in this [topic](https://forum.arduino.cc/index.php?topic=494199.msg3373826#quickreply))!   
 E) An **once started communication** in the app **has to be ended** before a new one is allowed, to not mess it up.   
 As the only exception I guard whether there is a failure in the communication (see G).   
 F) An expected trouble free **handshake** is implemented this way (see picture below):   
