@@ -50,7 +50,7 @@ With the state machine implementation it is easy and clear to split the two func
 One important trick with state machines, respectively event driven transitions from state to state is to use a time tick if needed to repeat something or to move on in a program. I use the same time tick for the periodically check of an app request, the handshake controlled communication and the progress in the LED programs. If different time ticks are needed  (like in my first attempt) they can simply be created in the model.   
 More information about the implementation are in the documentation of the model.   
 Here's the UML state machine:
-![state machine](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/SMofLEDviaApp.png)
+![state machine](https://github.com/orje/LEDviaApp_UNO/blob/master/doc/stuff/SM_of_LEDviaApp.png)
 ### 7  Concluding remarks
 So finally I realized my project with the following cornerstones:   
 A) I use two **exclusive (super-)states**: LED control and Serial communication.
